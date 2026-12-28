@@ -1,0 +1,93 @@
+{
+  "name": "Raj Kumar Vankudoth",
+  "branding": "Raj Kumar V",
+  "designation": "Python, Generative AI & AWS Cloud Developer",
+  "location": "Bengaluru, India",
+  "phone": "+91 79898 11261",
+  "linkedin": "https://www.linkedin.com/in/raj-kumar-vankudoth",
+  "email": "rajkumarv.careers@gmail.com",
+  "summary": "I build reliable AI systems that turn enterprise knowledge into actionable answers — from retrieval and agent orchestration to scalable Python APIs and cloud-native infrastructure.",
+  "highlights": [
+    {"value":"4+","label":"Years of hands-on experience","detail":"Building software since July 2022"},
+    {"value":"3","label":"Enterprise project case studies","detail":"Knowledge discovery, automation & search"},
+    {"value":"AWS","label":"Cloud-native delivery","detail":"Serverless, containers and CI/CD"}
+  ],
+  "about": [
+    "I'm a Python and Generative AI developer based in Bengaluru, with hands-on experience building backend systems and production LLM applications since July 2022.",
+    "My work spans the entire AI application lifecycle: indexing documents, improving retrieval quality, orchestrating agents, validating model outputs, and deploying dependable services on AWS.",
+    "I approach engineering with a focus on source-grounded answers, predictable APIs, repeatable evaluation, least-privilege access, and practical operational visibility. I collaborate with cloud architects, data engineers, frontend developers and QA teams from requirements through production support."
+  ],
+  "experience": [
+    {
+      "company":"HCL Technologies", "payroll":"On payroll of Global Edge Technologies Private Limited", "role":"Python Developer — Generative AI & AWS Cloud", "date":"Oct 2023 — Present", "location":"Bengaluru, India", "mark":"HCL",
+      "description":"Building enterprise Generative AI microservices and scalable AWS backend APIs for knowledge discovery and support automation.",
+      "points":["Designed end-to-end RAG pipelines combining dense vectors, BM25, semantic reranking, source metadata and automatic document ingestion.",
+      "Built stateful LangGraph multi-agent workflows with tool calling, structured output and retryable steps for support ticket resolution.",
+      "Implemented Bedrock Guardrails, Pydantic validation, RAGAS evaluation against golden datasets, and model fallback across Bedrock and Azure OpenAI.",
+      "Developed asynchronous FastAPI services with Redis caching, rate limiting and token tracking; shipped containerized workloads on ECS Fargate and EKS.",
+      "Established automated tests, GitHub Actions CI/CD, least-privilege IAM, Terraform/CDK infrastructure and CloudWatch operational observability."],
+      "tech":["Python","FastAPI","LangChain","LangGraph","AWS Bedrock","OpenSearch","PGVector","Lambda","ECS","EKS","RAGAS","Docker","Terraform"]
+    },
+    {
+      "company":"Wipro Technologies", "role":"Project Engineer — Python & AWS Backend Development", "date":"Mar 2023 — Sep 2023", "location":"Hyderabad, India", "mark":"W",
+      "description":"Developed Python APIs, conversational search assistants, reporting automation and AWS-based ingestion workflows for engineering and operations teams.",
+      "points":["Built semantic indexing and question answering with LlamaIndex, OpenAI and Bedrock embeddings, Pinecone and FAISS.",
+      "Created ETL pipelines and scheduled index refreshes with Pandas, Lambda, EventBridge, Step Functions and Celery.",
+      "Implemented conversation memory using DynamoDB and PostgreSQL and structured incident summaries with multi-step prompt chains.",
+      "Optimized SQL and API performance using CloudWatch and X-Ray; supported QA, UAT and production release cycles with tests and deployment checks."],
+      "tech":["Python","FastAPI","Flask","LlamaIndex","Pinecone","FAISS","AWS EC2","ECS","Lambda","DynamoDB","PostgreSQL","Celery"]
+    },
+    {
+      "company":"Zytcode Solutions Private Limited", "role":"Associate Intern — Python Software Development", "date":"Jul 2022 — Feb 2023", "location":"Bengaluru, India", "mark":"Z",
+      "description":"Built a foundation in backend engineering, databases, data automation and NLP prototyping.",
+      "points":["Developed Flask and Django REST APIs and SQL schemas for authentication, CRUD workflows and operational reporting.",
+      "Automated CSV and Excel validation, transformation and uploads to Amazon S3 using Python, Pandas and Boto3.",
+      "Implemented JWT authentication, role-based access control and request validation.",
+      "Helped prototype NLP text classification and keyword extraction using Hugging Face models and Scikit-learn; tested and documented APIs with cross-functional teams."],
+      "tech":["Python","Flask","Django","MySQL","PostgreSQL","Pandas","Boto3","S3","JWT","Hugging Face","Scikit-learn","Postman"]
+    }
+  ],
+  "skills": [
+    {"name":"Generative AI & LLMs","symbol":"AI","primary":true,"items":["RAG","LangChain","LangGraph","LlamaIndex","AWS Bedrock","Claude","Amazon Titan","Meta Llama","Azure OpenAI","OpenAI API","Hugging Face","Prompt engineering","Agentic workflows","Guardrails"]},
+    {"name":"Python & Backend","symbol":"PY","primary":true,"items":["Python","FastAPI","Flask","Django","REST APIs","AsyncIO","Celery","Redis","Pydantic","SQLAlchemy","SQL","Bash / Shell"]},
+    {"name":"AWS & Cloud","symbol":"AWS","primary":true,"items":["SageMaker","Lambda","ECS Fargate","EKS","S3","API Gateway","SQS / SNS","Step Functions","EventBridge","DynamoDB","RDS","IAM","CloudWatch","X-Ray","Secrets Manager","ElastiCache","EC2"]},
+    {"name":"Vector Search & Databases","symbol":"DB","items":["OpenSearch Serverless","Qdrant","Pinecone","FAISS","PGVector","BM25","Dense embeddings","Cross-encoder reranking","PostgreSQL","MySQL","DynamoDB","Redis"]},
+    {"name":"DevOps & Infrastructure","symbol":"CI","items":["Docker","Terraform","AWS CDK","GitHub Actions","CI/CD","Git","GitHub"]},
+    {"name":"Testing & Evaluation","symbol":"QA","items":["RAGAS","Pytest","Moto","FastAPI TestClient","Postman","Golden datasets","API contract tests"]},
+    {"name":"Data Handling & NLP","symbol":"ETL","items":["Pandas","Boto3","OpenPyXL","PyMuPDF","Unstructured","Scikit-learn"]},
+    {"name":"Engineering Practices","symbol":"ENG","items":["Agile Scrum","Code reviews","Swagger API documentation","Prompt versioning","Operational runbooks","Production troubleshooting"]}
+  ],
+  "projects": [
+    {
+      "id":"knowledge-discovery", "category":"RETRIEVAL-AUGMENTED GENERATION", "name":"Enterprise Knowledge Discovery Assistant", "company":"HCL Technologies", "date":"Oct 2023 — Present",
+      "description":"Enterprise document intelligence with hybrid search, reranking and source-grounded answers.",
+      "problem":"Teams need to find relevant technical knowledge across large document collections without manually searching through files.",
+      "solution":"An automatically indexed knowledge assistant combines keyword and semantic retrieval, reranks passages, then provides LLM answers tied to the original evidence.",
+      "features":["S3-triggered Lambda/SQS ingestion parses documents and enriches semantic chunks with metadata.","BM25 and dense vectors retrieve candidates from OpenSearch Serverless or PGVector; reranking prioritizes relevant passages.","Claude on Bedrock produces answers with source passages, with Bedrock Guardrails and Pydantic validation protecting outputs.","RAGAS evaluation against golden questions informs release decisions after changes to chunking, prompts or retrieval."],
+      "impact":"Automates indexing, makes enterprise information discoverable through plain-language questions, and makes answer quality measurable before releases.",
+      "diagram":[["Documents","S3 + Lambda"],["Index","Semantic chunks + vectors"],["Retrieve","BM25 + dense search"],["Grounded answer","Rerank + Bedrock"]],
+      "tech":["Python","FastAPI","LangChain","AWS Bedrock","OpenSearch Serverless","PGVector","S3","Lambda","SQS","RAGAS"]
+    },
+    {
+      "id":"ticket-agent", "category":"AGENTIC WORKFLOWS", "name":"Support Ticket Resolution Agent", "company":"HCL Technologies", "date":"Oct 2023 — Present",
+      "description":"Stateful LLM agent that classifies tickets, retrieves knowledge, uses tools and validates outputs.",
+      "problem":"Enterprise support tickets require classification, contextual lookup and coordinated actions; provider throttling and malformed model outputs can interrupt automation.",
+      "solution":"A LangGraph workflow with shared state and validated tool results, supported by retry and fallback routing.",
+      "features":["Graph nodes classify tickets, retrieve related information, call required tools and check results with shared ticket context.","Pydantic validates model responses into structured schemas; failed validation sends the step back for retry.","Exponential backoff and fallback between Azure OpenAI and Bedrock maintain continuity during provider rate limits.","CloudWatch traces and token counts make failed ticket runs diagnosable at the graph-node level."],
+      "impact":"Moves tickets toward resolution with less manual coordination, avoids forwarding malformed outputs, and helps teams investigate failures reliably.",
+      "diagram":[["Ticket","Classify intent"],["Knowledge","Retrieve context"],["Tool call","Shared state"],["Validation","Check / retry"]],
+      "tech":["Python","LangGraph","LangChain","FastAPI","AWS Bedrock","Azure OpenAI","Pydantic","Redis","CloudWatch","Pytest"]
+    },
+    {
+      "id":"conversational-search", "category":"BACKEND & SEMANTIC SEARCH", "name":"Conversational Search & Reporting Assistant", "company":"Wipro Technologies", "date":"Mar 2023 — Sep 2023",
+      "description":"Plain-language search and automated operational briefs with persistent conversation history.",
+      "problem":"Engineers need to search technical manuals and operational logs, retain context across questions and produce standard incident reports.",
+      "solution":"Python backend services combine semantic indexing, conversational memory and scheduled ingestion workflows.",
+      "features":["Pandas and Lambda clean manuals and logs; OpenAI or Bedrock embeddings index the content in Pinecone or FAISS.","DynamoDB and RDS PostgreSQL persist conversational state for returning users and follow-up questions.","EventBridge, Step Functions and Celery automate batch ingestion and scheduled index refreshes.","Prompt chains generate standardized operational briefs; CloudWatch and X-Ray profiling helps remove backend bottlenecks."],
+      "impact":"Makes updated documents searchable without manual refreshes, supports multi-turn questions, and standardizes incident histories into operational briefs.",
+      "diagram":[["Manuals + logs","Clean with Pandas"],["Vector index","Pinecone / FAISS"],["Conversation","Session memory"],["Report","Standard briefs"]],
+      "tech":["Python","FastAPI","Flask","LlamaIndex","OpenAI","AWS Bedrock","Pinecone","FAISS","DynamoDB","RDS PostgreSQL","EventBridge","Step Functions","Celery"]
+    }
+  ],
+  "education":{"degree":"Bachelor of Technology (B.Tech)","field":"Electronics and Communication Engineering (ECE)","location":"India"}
+}

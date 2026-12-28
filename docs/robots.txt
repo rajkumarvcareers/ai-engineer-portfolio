@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rajkumarvcareers.github.io/sitemap.xml
